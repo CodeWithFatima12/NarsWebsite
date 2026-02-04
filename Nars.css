@@ -1,0 +1,1284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,html {
+  width: 100%;
+  overflow-x: hidden;
+
+}
+
+/* hamburger */
+#hammm {
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+  margin-left: 3%;
+}
+#hammm {
+  z-index: 10; /* Ensure it's above other elements */
+  position: relative;
+}
+
+#mySidenav {
+  z-index: 20; /* Ensure it's above the body image */
+  position: fixed;
+  /* Additional styling as needed */
+}
+
+.sidenav {
+
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: white;
+  overflow-x: auto;
+  transition: 0.5s;
+  padding-top: 60px;
+
+}
+
+.sidenavv a {
+  padding: 13px 13px 13px 32px;
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+  display: block;
+  transition: 0.3s;
+
+}
+
+.sidenavvv a {
+  margin-left: 32px;
+  margin-top: 10px;
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+  display: block;
+  transition: 0.3s;
+
+}
+
+.oorder a:active {
+  border: 1px black dotted;
+}
+
+.oorder span {
+  padding: 5px;
+}
+
+.oorder {
+
+  display: flex;
+  margin-left: 32px;
+
+}
+
+.oorder a {
+  padding: 3px;
+  text-decoration: none;
+  color: black;
+}
+
+.sidenav a:hover {
+  text-decoration: underline;
+
+}
+
+.sidenav .first {
+  color: #FB8D90;
+}
+
+.sidenav .second {
+  color: #D0A54A;
+}
+
+
+
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 1%;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+  cursor: pointer;
+
+
+}
+
+/* hamburger-end */
+
+/* navbar start */
+
+/* small navbar start */
+.navbar-small {
+  background-color: black;
+}
+
+.logo1 img {
+  height: 50px;
+  width: 90px;
+
+  margin-left: 35%;
+}
+
+.logo1 a:active img {
+  border: 1px white dotted;
+}
+
+.icons {
+  color: white;
+
+}
+
+/* Search bar styling start */
+.search-bar {
+  display: flex;
+  align-items: center;
+
+  border: 2px solid white;
+  background-color: black;
+
+}
+
+.search-bar input {
+  background-color: black;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 5px;
+  width: 100%;
+}
+
+.search-bar input::placeholder {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.search-bar i {
+  color: white;
+  margin-left: 10px;
+  margin-right: 1%;
+  font-size: 14px;
+}
+
+/* under list adjstment */
+.flex-list {
+
+  display: flex;
+  justify-items: center;
+  justify-content: flex-start;
+  /* Align items to the left */
+  justify-content: space-evenly;
+  /* justify-content: center; */
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  /* Enables horizontal scroll on small screens */
+
+}
+
+.flex-list li {
+
+
+  color: white;
+  list-style-type: none;
+  padding: 5px;
+  white-space: nowrap;
+
+}
+
+.flex-list a {
+  padding: 8px;
+  font-size: 17px;
+  text-decoration: none;
+  color: white;
+}
+
+.first li {
+  color: #FB8D90;
+}
+
+.second li {
+  color: #D0A54A;
+}
+
+.other:hover {
+  text-decoration: underline;
+
+}
+
+.first:focus {
+  border: 1px #FB8D90 dotted;
+
+}
+
+.first:hover {
+  text-decoration: underline;
+  color: #FB8D90;
+}
+
+.second:focus {
+  border: 1px #D0A54A dotted;
+}
+
+.second:hover {
+  text-decoration: underline;
+  color: #D0A54A;
+
+}
+
+.other:focus {
+  border: 1px white dotted;
+}
+
+/* under list adjustment end */
+/* input handle */
+.in2 {
+  background-color: black;
+  border: 0;
+  border-bottom: 2px solid white;
+  color: white;
+
+}
+
+.in2 input::placeholder {
+  font-size: 12px;
+  color: white;
+
+}
+
+.in2:focus-within {
+  border: 2px dotted white;
+  background-color: black;
+
+}
+
+/* small navbar end */
+
+/* second nav large */
+.TotalWebsite {
+  position: relative;
+}
+
+
+.navbar-large {
+  background-color: black;
+
+}
+
+.logo img {
+  width: 100px;
+  height: 55px;
+  margin-left: 28%;
+}
+
+.logo a:active img {
+
+  border: 1px white dotted;
+
+}
+
+#order {
+  color: white;
+  margin-left: 40px;
+  text-decoration: none;
+}
+
+#order:hover {
+  color: lightgrey;
+}
+
+.icons {
+  color: white;
+  font-size: 18px;
+
+
+
+}
+
+.shopping a {
+  padding: 1px;
+
+  text-decoration: none;
+}
+
+.shopping a:focus {
+  border: 1px white dotted;
+}
+
+.counting {
+
+  color: white;
+}
+
+#order {
+  font-size: 13px;
+  margin-top: 2%;
+  text-wrap: nowrap;
+
+}
+
+.in2 input::placeholder {
+  font-size: 0.66em;
+
+}
+
+/* large nav end */
+/* resposiveness */
+/* Default: hide both navbars */
+.navbar-large,
+.navbar-small,
+.footerr,
+.smallfooter {
+  display: none;
+}
+
+/* For laptops and bigger screens (e.g., 1024px and up) */
+@media (min-width: 1024px) {
+
+  .navbar-large,
+  .footerr {
+    display: block;
+    /* Show large screen navbar */
+  }
+
+}
+
+@media (width: 1024px) {
+  .in2 input::placeholder {
+    font-size: 0.51em;
+
+
+  }
+
+  #order {
+    margin-top: 6%;
+    font-size: 10px;
+  }
+
+  .search-bar i {
+    font-size: 14px;
+  }
+
+  .icons {
+    font-size: 16px;
+  }
+
+  .flex-list a {
+    font-size: 15px;
+    text-decoration: none;
+  }
+}
+
+/* For tablets and mobile screens (e.g., less than 1024px) */
+@media (max-width: 1023px) {
+
+  .navbar-small,
+  .smallfooter {
+    display: block;
+    /* Show small screen navbar */
+  }
+
+
+  .navbar-large,
+  .footerr {
+    display: none;
+  }
+
+  .flex-list a {
+    font-size: 15px;
+    text-decoration: none;
+  }
+
+  #hammm {
+    font-size: 25px;
+  }
+
+}
+
+/* body start */
+/* forlarge screen */
+.bigpic {
+
+  position: relative;
+}
+
+.imgb {
+  width: 100%
+}
+
+.text-overlay {
+  position: absolute;
+  top: 25%;
+  /* Adjust top position */
+  left: 8%;
+  /* Adjust left position */
+  bottom: 10%;
+  color: black;
+  font-size: 0.5em;
+}
+
+.text-overlay p {
+  font-size: 70px;
+  line-height: 60px;
+  font-weight: 100;
+
+}
+
+.text-overlay span {
+  font-size: 20px;
+  font-weight: 400;
+  color: rgb(242, 84, 118);
+
+}
+
+/* forlarge screen end */
+
+/* for small screen */
+.smallpic {
+  position: relative;
+}
+
+.smallpic img {
+  width: 100%;
+
+}
+.text-overlaymin {
+  position: absolute;
+  top: 5%;
+  /* Adjust top position */
+  left: 5%;
+  /* Adjust left position */
+  right: 1%;
+  color: black;
+  text-align: center;
+}
+.text-overlaymin p{
+  font-size: 40px;
+  line-height: 34px;
+  font-weight: 100;
+}
+.text-overlaymin span{
+  color: rgb(242, 84, 118);
+
+  font-size: 15px;
+  
+}
+
+
+/* for small screen end */
+/* responsiveness */
+.bigpic,
+.smallpic {
+  display: none;
+}
+
+@media (min-width: 768px) {
+
+  .bigpic {
+    display: block;
+
+  }
+
+}
+
+/* For tablets and mobile screens (e.g., less than 1024px)  */
+ @media (max-width:767px) {
+
+  .smallpic {
+    display: block;
+
+  }
+
+  .bigpic {
+    display: none;
+
+  }
+
+}
+
+/* for picture adjustment */
+@media(max-width:390px){
+  .text-overlaymin {
+    top: 1.5%;
+    /* Adjust top position */
+  }  
+}
+
+
+.text-overlay p,.text-overlaymin p {
+  animation: foldUnfold 5s infinite;
+  /* Sets the folding origin to the left */
+}
+
+@keyframes foldUnfold {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+
+  50% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+}
+
+
+ @media (max-width:912px) {
+  .bigpic p {
+    font-size: 40px;
+    line-height: 35px;
+  }
+
+  .bigpic span {
+    font-size: 15px;
+  }
+
+}
+@media (min-width:1023px) {
+  .bigpic img {
+    height: 440px;
+
+  }
+
+} 
+
+/* responsiveness end for pic  */
+
+/* bodyend */
+
+/* footer start */
+.footerr {
+  background-color: black;
+  color: white;
+  padding: 15px;
+  /* margin-bottom: 0%; */
+  padding: 0%;
+
+}
+
+.formm #heading {
+  font-weight: 100;
+  font-size: 43px;
+
+}
+
+.formm p {
+  font-weight: 100;
+
+  margin-bottom: 0%;
+  font-size: 15px;
+
+}
+
+.footerr a:active {
+  border: 1px white dotted;
+}
+
+.footerr table td {
+  font-weight: 200;
+  font-size: 12px;
+}
+
+.footerr table th {
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.footerr table a {
+  color: white;
+  text-decoration: none;
+}
+
+.footerr table {
+  width: 100%;
+  border-collapse: separate;
+  /* Adjusts the spacing between each column */
+}
+
+.footerr table th,
+td {
+  padding: 5px 20px;
+  text-align: left;
+  text-wrap: nowrap;
+}
+
+.footerr form a {
+  color: white;
+}
+
+.footericons a {
+  color: white;
+
+}
+
+.footerr table a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+.footericons i {
+  font-size: 24px;
+}
+
+.footericons a:active {
+  border: 1px white dotted;
+}
+
+.footerlast p {
+  font-size: 12px;
+}
+
+#selectt {
+  font-size: 14px;
+  text-wrap: nowrap;
+}
+
+.footerr input,
+button {
+  background-color: black;
+
+  border-radius: 0;
+
+}
+
+.footerr .inp {
+  height: 45px;
+
+}
+
+.footerr input::placeholder {
+  color: white;
+  font-weight: lighter;
+}
+
+.footerr label {
+  font-size: 14px;
+}
+
+.selectcountry select {
+  background-color: black;
+  color: white;
+  border-radius: 0;
+  height: 40px;
+  width: 175px;
+
+}
+
+#text,
+#signup {
+  border-radius: 0;
+
+}
+#textt,
+#signupp,#signuppp,#signupppp 
+  {
+  border-radius: 0;
+
+}
+
+.footerr .btn {
+  border: 1px white solid;
+  border-radius: 0;
+  color: white;
+  width: 150px;
+  height: 45px;
+}
+.footerr input:focus-within {
+  color: white;
+  border: 1px white dotted;
+  background-color: black;
+}
+.selectcountry select:focus-within {
+  border: 1px white dotted;
+  background-color: black;
+  color: white;
+
+}
+
+.footerr .btn:hover {
+  background-color: white;
+  border: 1px black dotted;
+  color: black;
+  transition: 2s;
+}
+
+/* large footer end */
+/* small footer start */
+/* for sections start */
+
+.footer-section {
+  display: flex;
+  justify-content: space-between;
+  /* Align text left and button right */
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px white solid;
+  border-top: 1px white solid;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  padding: 8px;
+  font-size: 18px;
+}
+
+.footer-section button {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.links {
+  display: none;
+  /* Initially hidden */
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+
+/* for sections end */
+
+.smallfooter {
+  background-color: black;
+  color: white;
+  padding: 15px;
+  margin-bottom: 0;
+
+}
+
+.smallfooter input,
+button {
+  background-color: black;
+
+  border-radius: 0;
+
+}
+
+.smallfooter .inp {
+  height: 45px;
+
+}
+
+.smallfooter input::placeholder {
+  color: white;
+  font-weight: lighter;
+}
+
+.smallfooter .btn {
+  border: 1px white solid;
+  border-radius: 0;
+  color: white;
+  width: 150px;
+  height: 45px;
+}
+
+.smallfooter a:active {
+  border: 1px white dotted;
+}
+
+.smallfooter input:focus-within {
+  color: white;
+  border: 1px white dotted;
+  background-color: black;
+}
+
+.smallfooter #smallbtn:hover {
+  background-color: white;
+  border: 1px black dotted;
+  color: black;
+}
+
+.smallfooter form a {
+  color: white;
+}
+
+.smallinp {
+  width: 100px;
+}
+
+.footericonss {
+  display: flex;
+  justify-content: space-around;
+}
+
+/* small footer end */
+/* footer end */
+
+
+/* for body pic ,video start*/
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  /* Ensure full width */
+  margin: auto;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+  outline: none;
+}
+.video-container1 {
+  width: 100%;
+
+}
+
+.video-container1 video {
+  width: 100%;
+  height: 440px; /* Set your desired height here */
+  object-fit: cover; /* Maintain aspect ratio */
+  display: block;
+  outline: none;
+}
+
+
+.overlay-text {
+  position: absolute;
+  top: 20%;
+  left: 5%;
+  color: black;
+  padding: 10px;
+}
+
+.video-container span {
+  font-weight: 100;
+  font-size: 75px;
+  line-height: 40px;
+}
+
+.video-container small {
+  font-size: 18px;
+  font-weight: 200;
+}
+
+.video-container button {
+  color: black;
+  width: 42%;
+  height: 16%;
+  background-color: transparent;
+  margin-top: 1%;
+  font-size: medium;
+}
+
+.video-container button:hover {
+  background-color: black;
+  color: white;
+  transition: 1s;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.popup-content {
+  background-color: white;
+  border: 1px solid black;
+  padding: 20px;
+  position: relative;
+  text-align: center;
+  width: fit-content;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+.popup-content .close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.popup-content p {
+  margin-top: 30px;
+  font-size: 16px;
+}
+
+.smallvideo {
+  display: none;
+}
+
+.bodyvideo p {
+  cursor: pointer;
+  margin-top: 5%;
+}
+
+.text-overlayminn {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  right: 1%;
+  color: black;
+  text-align: center;
+}
+
+.text-overlayminn span {
+  font-size: 50px;
+  font-weight: 100;
+  line-height: 30px;
+}
+
+.text-overlayminn small {
+  font-size: 15px;
+  font-weight: 200;
+}
+
+.smallvideo button {
+  padding: 2px;
+  font-size: 9px;
+  width: 30%;
+  height: 50%;
+  background-color: transparent;
+  color: black;
+}
+
+.smallvideo button:hover {
+  background-color: black;
+  color: white;
+  transition: 1s;
+}
+
+.bigvideo,
+.smallvideo {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .smallvideo {
+    display: block;
+    position: relative;
+  }
+
+  .bigvideo {
+    display: none;
+  }
+
+  .smallvideo video {
+    width: 100%;
+    border: none;
+  }
+}
+
+@media (min-width: 768px) {
+  .bigvideo {
+    display: block;
+  }
+
+  .smallvideo {
+    display: none;
+  }
+
+}
+
+@media (width: 912px) {
+  .overlay-text {
+    top: 10%;
+  }
+
+}
+
+@media (width: 1024px) {
+  .video-container small {
+    font-weight: 100;
+    font-size: 12px;
+  }
+
+  .bodyvideo p {
+    cursor: pointer;
+    margin-top: 0%;
+  }
+
+}
+
+@media (min-width: 768px) and (max-width: 912px) {
+  .video-container span {
+    font-weight: 100;
+    font-size: 45px;
+    line-height: 28px;
+
+  }
+
+  .video-container small {
+    font-size: 12px;
+    font-weight: 200;
+  }
+
+  .video-container button {
+    font-size: small;
+  }
+
+  .overlay-text {
+    top: 5%;
+  }
+
+}
+
+/* .......................... */
+.optionspics img {
+  width:100%;
+  height: 380px;
+}
+.optionspics a:hover{
+  background-color: #D0A54A;
+  padding:0px 10px;
+  border: 1px dotted white;
+
+  transition: 2s;
+}
+
+.shopsadjustment {
+  text-align: center;
+
+  background-color: black;
+
+}
+
+.shopsadjustment a {
+  color: white;
+  font-weight: 200;
+  font-size: larger;
+
+  text-decoration: none;
+}
+
+.shopsadjustment a:active {
+  border: 1px dotted white;
+}
+
+.picaa {
+  height: 600px;
+  width: auto;
+  background-image: url("bodypics/skin\ care.webp");
+}
+
+.picbb {
+  height: 600px;
+  width: auto;
+  background-image: url("bodypics/matchshade.webp");
+}
+
+.piccc {
+  height: 600px;
+  width: auto;
+  background-image: url("bodypics/explorecoolection.webp");
+}
+
+.picaa p,.picbb p,.piccc p {
+  margin-left: 10%;
+  margin-top: 5%;
+}
+
+.picaa span,.picbb span,.piccc span {
+  margin-left: 10%;
+  margin-top: 5%;
+}
+
+.explorepics .picaa p,.picbb p ,.piccc p{
+  font-size: 50px;
+  line-height: 40px;
+  font-weight: 100;
+}
+
+.picaa span,.picbb span,.piccc span {
+  font-weight: 200;
+}
+
+
+
+
+.explorepics button {
+  margin-top: 2%;
+  margin-left: 10%;
+  background-color: transparent;
+  width: 150px;
+  font-size: 15px;
+  border: 1px black solid;
+}
+
+
+
+.optionspics{
+  overflow-x: hidden;
+  }
+.explorepics button:hover{
+  background-color: black;
+  color: white;
+  transition: 2s;
+
+}
+@media (max-width:767px) {
+  .optionspics{
+  overflow-x: hidden;
+  }
+  .optionspics .row{
+    width: fit-content;
+  }
+}
+
+
+/* small slider code start */
+.explorepicsslider {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  overflow: hidden;
+  margin: auto;
+  display: none;
+}
+.slider-content {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 300%; /* Ensure the content is wide enough to accommodate all slides */
+}
+.slider-content .slide {
+  flex: 0 0 100%; /* Each slide takes up 100% of the container */
+  box-sizing: border-box;
+}
+.sliderdots{
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  /* align-items: center; */
+}
+.sliderdots .dot {
+  width: 10px;
+  height: 10px;
+  margin: 5px;
+  border-radius: 50%;
+  border: 1px black solid;
+  cursor: pointer;
+  background-color: transparent; /* Ensure dots have button styling */
+}
+.dot.active {
+  background-color: #333;
+}
+.slide-content {
+  height: 600px;
+  width: 100%;
+  overflow: hidden;
+  background-size: cover; /* Ensure images cover the container */
+}
+.slider-content .picaaa {
+  height: 600px;
+  width: auto;
+
+  background-image: url("bodypics/skin care.webp");
+
+}
+.slider-content .picbbb {
+  height: 600px;
+  width: auto;
+
+  background-image: url("bodypics/matchshade.webp");
+}
+.slider-content .picccc {
+  height: 600px;
+  width: auto;
+
+  background-image: url("bodypics/explorecoolection.webp");
+}
+.slider-content .picaaa p,.picbbb p,.picccc p {
+  margin-left: 3%;
+  margin-top: 2%;
+  font-size: 45px;
+  line-height: 45px;
+  font-weight: 100;
+}
+.slider-content .picaaa span,.picbbb span,.picccc span {
+  margin-left: 3%;
+  margin-top: 1%;
+  font-size: 15px;
+  font-weight: 100;
+}
+/* .button-container {
+  margin-top: 2%;
+  margin-left: 10%;
+} */
+.slider-content button {
+  margin-top: 1%;
+  margin-left: 3%;
+  background-color: transparent;
+  width: 170px;
+  font-size: 15px;
+  border: 1px black solid;
+  height: 25px;
+}
+.slider-content button:hover {
+  background-color: black;
+  color: white;
+  transition: 2s;
+  margin-top: 5%;
+}
+.explorerow button:hover{
+  transition: 2s;
+  margin-top: 5%;
+
+}
+@media (min-width:766px) and (max-width:1024px) {
+
+
+   
+  .explorerow .picaa span,.picbbb span,.piccc span {
+     text-wrap: nowrap;
+     font-size: 13px;
+   }
+ 
+ 
+ .explorerow .picaa p,.picbb p,.piccc p {
+     font-size: 30px;
+     line-height: 30px;
+     text-wrap: nowrap;
+ 
+   }
+ 
+ 
+ }
+ 
+@media (max-width: 540px) {
+  .explorepicsslider {
+    display: block;
+  
+  }
+  .explorepics {
+    display: none;
+  }
+}
+
+/* small slider code end */
+
+
+/* for body pic vidoe end */

@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+  }
+  /* signup ,Track order and signin page start */
+.submissionpages{
+   
+ margin-top: 5px;  
+ margin-bottom: 5px;
+
+}  
+/* .SubmissionpagesInner{
+    background-color:gold;
+} */
+.SubmissionpagesInner .linkrow a{
+     color: black;
+     text-decoration: none;
+     text-wrap: nowrap;
+      font-size: 15px;
+}
+.row2 a{
+    color: white;
+    text-decoration: none;
+    padding: 3px;
+    font-size:18px;
+
+}
+
+.row2 a:active{
+
+    border: 1px white dotted;
+}
+.row2 {
+    text-align: center;
+    padding: 3px;
+    background-color: black;
+}
+
+.row3 p{
+    text-align: center;
+    padding:18px;
+    text-wrap:wrap ;
+}
+
+.flex-list2 {
+    display: flex;
+    flex-wrap: nowrap;           /* Prevent wrapping */
+    overflow-x: auto;           /* Horizontal scroll for small screens */
+    gap: 1px; 
+    padding: 0%; 
+    margin: 0%;
+  }
+  
+  .flex-list2 li {
+    color: white;               /* Text color */
+    background-color: black;    /* Background color */
+    list-style-type: none;      /* Remove bullet points */
+    padding: 5px;               /* Padding inside the box */
+    white-space:nowrap;        /* Prevent text wrapping */
+    height: 135px;              /* Fixed height */
+    width:195px;               /* Fixed width */
+    display: flex;              /* Flexbox for inner alignment */
+    flex-direction: column;     /*  items vertically */
+    align-items: center;        /* Center content horizontally */
+    justify-content: center;    /* Center content vertically */
+    text-align: center;         /* Center text */
+    gap: 10px;
+     flex-shrink: 0;
+}
+.flex-list2 img {
+    max-width: 80%;             /* Adjust image size to fit */
+    max-height: 60%;            /* Maintain aspect ratio */
+}
+.row5{
+    /* background-color: rgb(234, 230, 230);  */
+
+    background-color: #F6F6F6;
+
+}
+/* class for main headings adjust */
+.Heading{
+    text-align: center;
+  
+}
+.Heading h1{
+    font-weight: 100;
+}
+.Heading a{
+        color: black;
+        font-size: small;
+
+}
+#signbtn{
+    display: flex; 
+    justify-content: center; 
+    /* align-items: center;  */
+
+}
+.submissionform button{
+   width: 150px;
+    padding: 8px;
+    color: white;
+
+
+}
+.submissionform button:hover{
+    background: white;
+    color: black;
+    transition: 1s;
+}
+.textt{
+    text-wrap: nowrap;
+
+     
+}
+/* Default: Show the largee row, hide the smalll row */
+
+.largee {
+    text-align: center;
+    visibility: visible;
+    font-size: 15px;
+}
+
+.smalll {
+    text-align: center;
+    visibility: hidden;
+    font-size: 12px;
+    align-items: center;
+    
+}
+.iconssignin{
+    
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+.wish p{
+    font-size: 28px;
+}
+.wish input{
+    border: 1px black solid;
+}
+.wishbtn button{
+    background-color: white;
+    color: black;
+    padding: 4px;
+    border: 1px black solid;
+       width: 190px;
+}
+.wishbtn button:hover{
+    background-color: black;
+    color: white;
+    border: 1px white solid;
+    transition: 1s;
+}
+.submissionform  input{
+    border-radius: 0px;
+}
+.submissionform  .inp{
+   height:56px;
+}
+.wish .inp{
+    height: 45px;
+    border-radius: 0px;
+}
+.privacy{
+    font-size: 15px;
+    
+}
+
+.pswd{
+    font-size: 12px;
+    text-wrap: nowrap;
+}
+#Forgotpswd{
+    color: black;
+}
+.submissionform input{
+    border: 1px black solid;
+}
+
+.Trackorderlinkrow a{
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+}
+.Trackorderlinkrow a:active{
+    border: 1px black dotted;
+}
+.Trackorder{
+    margin-bottom: 2%;
+     margin-left: 1%;
+    border: 1px black solid;
+}
+.Trackorder .inp{
+    border: 1px black solid;
+    border-radius: 0px;
+}
+.Trackorder .Heading small{
+    font-size: 13px;
+}
+ .Trackorder .Heading h1{
+    
+    font-weight: 100;
+}
+
+.Trackorder button{
+    height: 40px;
+}
+.Trackorder .Heading p{
+    font-size: 15px;
+}
+.row3 #being {
+    font-size: 40px;
+  text-align: center;
+  padding: 10px;
+}
+
+@media (max-width: 1023px) {
+
+    /* for forms fonts */
+    .row2 a{
+        font-size:15px;
+       } 
+       .row3 #being{
+        font-size:25px ;
+       }
+       .flex-list2 li{
+        font-size: 13px;
+       }
+
+       /* for small tablets and phones */
+
+
+       .largee {
+        visibility: hidden;
+        }
+
+    .smalll {
+        visibility: visible;
+    }
+
+
+
+/* for font adjustment of form */
+
+
+       .privacy{
+        
+        font-size: 12px;
+    }
+    .Heading h1{
+        font-size: 24px;
+        text-wrap: nowrap;
+    }
+    .formtext{
+    
+        font-size: 12px;
+    }
+    .Heading a{
+       font-size: 12px;  
+    }
+    .submissionform label{
+        font-size: 15px;
+    }
+    .submissionform .inp{
+        height: 40px;
+    }
+    .pswdd small{
+        font-size: 15px;
+    }
+    
+/* for track order page */
+    .Trackorder .Heading small{
+        font-size: 9px;
+    }
+    .Trackorder button{
+        height: 35px;
+    }
+    .Trackorder .Heading p{
+        font-size: 12px;
+    }
+
+    .flex-list2 li {
+        height: 100px;              /* Fixed height */
+        width:180px;               /* Fixed width */
+    } 
+    .flex-list2 img {
+        max-width: 60%;             /* Adjust image size to fit */
+        max-height: 40%;            /* Maintain aspect ratio */
+    }
+    .flex-list2 li {
+        font-size: 10px;
+    }
+    
+}
+.linkrow a:active{
+    border: 1px black dotted;
+}
+.linkrow a:hover{
+    text-decoration: underline;
+}
+/* signup,Track order and signin page end */
+
+

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NARS Chatbot</title>
+
+  <!-- Dialogflow Messenger Styles + Custom Box -->
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background: url('bodypics/careernars.webp') no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+    }
+
+    .welcome-box {
+      position: absolute;
+      top: 1%;
+      left: 1%;
+      background-color: rgba(255, 255, 255, 0.833);
+      color: black;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      font-size: 20px;
+      width: 40%;
+      text-align: center;
+    }
+
+    .small-video {
+      position: absolute;
+      top: 15%;
+      right: 3%;
+      width: 350px;
+      height: 350px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .video-text-box {
+      position: absolute;
+      top: 3%;
+      right: 3%;
+      background-color: rgba(255, 255, 255, 0.833);
+      color: black;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      font-size: 16px;
+      width: 310px;
+      text-align: center;
+    }
+
+    df-messenger {
+      --df-messenger-button-titlebar-color: #eeeeee;  /* Black button */
+      --df-messenger-chat-background-color:  #000000;
+      --df-messenger-font-color: #000000;
+      --df-messenger-send-icon: #000000;
+      --df-messenger-user-message: #eeeeee;
+      --df-messenger-bot-message: #f5f5f5;
+    }
+
+    df-messenger::part(chat-frame) {
+      border: 3px solid white !important;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Welcome Text Box -->
+  <div class="welcome-box">
+    <strong>Welcome to Nars Assistant</strong><br>
+    How can I help you?
+  </div>
+  
+  <!-- Video Text Box -->
+  <div class="video-text-box">
+    <strong>How can I help you?</strong><br>
+    Click the bot chat button for conversation.
+  </div>
+
+  <!-- Right-Side Mini Video -->
+  <video class="small-video" autoplay muted loop>
+    <source src="videosforcards/SettingMist.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Dialogflow Chatbot -->
+  <df-messenger
+  intent="WELCOME"
+  chat-title="Nars_Assistant"
+  agent-id="51f2e7f1-9e86-466d-939d-19b03a807a56"
+  language-code="en"
+></df-messenger>
+
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+</body>
+
+</html>

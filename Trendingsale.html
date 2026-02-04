@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nars coasmetics</title>
+    <link rel="stylesheet" href="Nars.css">
+    <link rel="stylesheet" href="trendingsale.css">
+    <script src="nars.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- link for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- link for icons end -->
+
+</head>
+
+<body>
+
+    <div id="header"></div>
+    <div class="tren">
+        <img class="img-fluid" src="bodypics/careernars.webp" alt="">
+        <div class="textover">
+            <p>EXPLORE TRENDING <br>PRODUCTS...</p>
+        </div>
+    </div>
+
+    <br>
+    <div id="product-list"></div>
+<br>
+<script>
+    const productList = document.getElementById('product-list');
+
+    // Load XML file
+    const xhr = new XMLHttpRequest();
+    xhr.open('GET', 'NarsProducts.xml', true);
+    xhr.onload = function () {
+        if (xhr.status === 200) {
+            const xml = xhr.responseXML;
+            const products = xml.evaluate("/products/category[@name='Trending']/product", xml, null, XPathResult.ANY_TYPE, null);
+
+            // Clear the previous content
+            productList.innerHTML = '';
+
+            let product = products.iterateNext();
+            while (product) {
+                const productName = product.querySelector('name').textContent;
+                const productPrice = product.querySelector('price').textContent;
+                const productDescription = product.querySelector('description').textContent;
+                const productImage = product.querySelector('image').textContent;
+
+                const productHTML = `
+                    <div class="cards">
+                        <p class="description">${productDescription}</p>
+                        <img src="${productImage}" alt="${productName}">
+                        <p class="name">${productName}</p>
+                        <div class="row">
+                            <div class="col-8"></div>
+                            <div class="col-4">
+                                <span>$${productPrice}</span>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <br>
+                                <button onclick="addToBag('${productImage}', '${productName}', '${productPrice}')">ADD TO BAG</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                productList.insertAdjacentHTML('beforeend', productHTML);
+                product = products.iterateNext();
+            }
+        }
+    };
+    xhr.send();
+
+</script>
+
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

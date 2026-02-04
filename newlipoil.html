@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nars coasmetics</title>
+    <link rel="stylesheet" href="Nars.css">
+    <link rel="stylesheet" href="makeeup.css">
+    <script src="nars.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- link for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- link for icons end -->
+
+</head>
+
+<body>
+
+
+    <div id="header"></div>
+    <div class="container-fluid">
+
+        <div class="row mt-1">
+            <div class="col-1"></div>
+            <div class="col-sm-5 linkrow">
+                <a href="Nars.html">NARS</a>
+                <span>|</span>
+                <a href="newlipoil.html">New AfterGlow Lip Oil</a>
+            </div>
+            <div class="col-sm-6"></div> <br><br>
+        </div>
+        
+          <div id="explorlipoil">
+            <p>Explore New AfterGlow Lip Oil</p>
+
+          </div>
+
+         <br>
+    </div>
+    <div class="slider-container">
+        <div class="slider">
+            <div class="slides">
+              <div class="slide"><img src="bodypics/sliderlipoil.webp" class="img-fluid" alt="Image 1"></div>
+              <div class="slide">
+                <video autoplay muted loop>
+                  <source src="videosforcards/slidervideolipoil.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="slide"><img src="bodypics/sliderpicoil2.webp" class="img-fluid" alt="Image 3"></div>
+              <div class="slide"><img src="bodypics/sliderpic3.webp" class="img-fluid" alt="Image 4"></div>
+              <div class="slide"><img src="bodypics/sliderpic4.webp" class="img-fluid" alt="Image 5"></div>
+            </div>
+          
+            <div class="navigation">
+              <button id="prev">&#10094;</button>
+              <button id="next">&#10095;</button>
+            </div>
+          </div>
+    
+    </div>
+      <br>
+      <div id="explorlipoil2" >
+        <p> SEE RESULTS</p>
+      </div>
+      <div id="videoforlipoilnew">
+
+        <video autoplay muted loop>
+            <source src="videosforcards/lipsglows.mp4" type="video/mp4">
+        </video>
+
+        <video autoplay muted loop>
+            <source src="videosforcards/slidervideolipoil.mp4" type="video/mp4">
+          </video>
+
+
+    </div>
+
+      <script>
+          const slides = document.querySelector('.slides');
+      let currentIndex = 0;
+      
+      function updateSlider(index) {
+        slides.style.transform = `translateX(-${index * 100}%)`;
+      }
+      
+      function showPrevSlide() {
+        currentIndex = (currentIndex - 1 + slides.children.length) % slides.children.length;
+        updateSlider(currentIndex);
+      }
+      
+      function showNextSlide() {
+        currentIndex = (currentIndex + 1) % slides.children.length;
+        updateSlider(currentIndex);
+      }
+      
+      document.getElementById('prev').addEventListener('click', showPrevSlide);
+      document.getElementById('next').addEventListener('click', showNextSlide);
+      // Automatic sliding
+      // let autoSlideInterval = setInterval(showNextSlide, 2000);
+      
+      
+      // Initialize the slider
+      updateSlider(currentIndex);
+      
+      </script>
+      
+
+
+      <div id="lipoilcart">
+        <p>ADD TO YOUR BAG</p>
+        
+      </div>
+
+      <div id="lipoil" class="section active">
+        <!-- Face Products -->
+    </div>
+    <br><br>
+    
+    
+    <script>
+        function showSection(sectionId, xpath) {
+            // Hide all sections
+    
+            // Show the selected section
+            const sectionToShow = document.getElementById(sectionId);
+            sectionToShow.style.display = 'flex';
+    
+            // Load XML file
+            const xhr = new XMLHttpRequest();
+            xhr.open('GET', 'NarsProducts.xml', true);
+            xhr.onload = function () {
+                if (xhr.status === 200) {
+                    const xml = xhr.responseXML;
+                    const products = xml.evaluate(xpath, xml, null, XPathResult.ANY_TYPE, null);
+    
+                    // Clear the previous content
+                    sectionToShow.innerHTML = '';
+    
+                    let product = products.iterateNext();
+                    while (product) {
+                        const productId = product.querySelector('id').textContent;
+                        const productName = product.querySelector('name').textContent;
+                        const productPrice = product.querySelector('price').textContent;
+                        const productDescription = product.querySelector('description').textContent;
+                        const productImage = product.querySelector('image').textContent;
+    
+                        const productHTML = `
+                            <div class="cards">
+                                <p class="description">${productDescription}</p>
+                                <img src="${productImage}" alt="${productName}">
+                                <p class="name">${productName}</p> 
+                                <div class="row">
+                                    <div class="col-8"></div>
+                                    <div class="col-4">
+                                        <span>$${productPrice} </span>
+                                    </div>
+                                </div>
+    
+                                <div class="row">
+                                    <div class="col-12">
+                                        <br>
+                                  <button onclick="addToBag('${productImage}', '${productName}', '${productPrice}')">ADD TO BAG</button>
+
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+    
+                        sectionToShow.insertAdjacentHTML('beforeend', productHTML);
+                        product = products.iterateNext();
+                    }
+                }
+            };
+            xhr.send();
+        }
+    
+        // Show the default section
+        showSection('lipoil', "/products/category[@name='Lipoil']/product");
+
+    </script>
+    
+
+    <div id="footer"></div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,617 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.linkrow a {
+  color: black;
+  text-decoration: none;
+  text-wrap: nowrap;
+  font-size: 15px;
+}
+
+.linkrow a:active {
+
+  border: 1px black dotted;
+}
+
+.linkrow a:hover {
+  text-decoration: underline;
+}
+
+
+.flex-list3 {
+  display: flex;
+  flex-wrap: nowrap;
+  /* Prevent wrapping */
+  overflow-x: auto;
+  /* Horizontal scroll for small screens */
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  overflow-y: hidden;
+}
+
+.flex-list3 a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  /* Text color */
+  text-decoration: none;
+  /* Remove underline from anchor */
+  list-style-type: none;
+  /* Remove bullet points */
+  padding: 5px;
+  /* Padding inside the box */
+  height: 160px;
+  /* Fixed height */
+  width: 153px;
+  /* Fixed width */
+  text-align: center;
+  /* Center text */
+  white-space: nowrap;
+  /* Prevent text wrapping */
+  gap: 20px;
+  flex-shrink: 0;
+  transition: border 0.3s;
+  /* Smooth transition for border */
+}
+
+.flex-list3 a img {
+  max-width: 100%;
+  /* Ensure images fit within the container */
+  height: auto;
+}
+
+
+.flex-list3 a:focus {
+  border: 1px dotted black;
+  /* Add border when item is clicked or focused */
+}
+
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.cards {
+  padding: 8px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+  height: 470px;
+}
+
+.cards img {
+  max-width: 100%;
+  height: 250px;
+}
+
+.cards img:hover {
+  height: 50%;
+  transition: 1s;
+
+}
+
+.name {
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.description {
+  font-size: 15px;
+  font-weight: 400;
+
+}
+
+.cards .row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cards button {
+  background-color: transparent;
+  border: 1px solid black;
+  padding: 8px;
+  cursor: pointer;
+  color: black;
+  width: 250px;
+  height: 40px;
+}
+
+.cards button:hover {
+  background-color: black;
+  color: white;
+  transition: 2s;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: flex;
+}
+
+
+/* #shopall video {
+  width: 100%;
+  overflow-x: hidden;
+  height: fit-content;
+} */
+#videosetting video {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  /* Ensures the video covers the container while maintaining aspect ratio */
+  overflow-x: hidden;
+}
+
+#videosetting {
+  display: none;
+  border: 2px black solid;
+
+}
+
+.video-description {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
+  border-bottom: 1px white solid;
+}
+
+.video-description p {
+  font-size: x-large;
+}
+
+
+#videoforeye video {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  /* Ensures the video covers the container while maintaining aspect ratio */
+  overflow-x: hidden;
+}
+
+#videoforlip video {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  /* Ensures the video covers the container while maintaining aspect ratio */
+  overflow-x: hidden;
+}
+
+#videoforcheek video {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  /* Ensures the video covers the container while maintaining aspect ratio */
+  overflow-x: hidden;
+}
+
+#results {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px black solid;
+  background-color: black;
+  display: none;
+
+}
+
+#resultslip {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px black solid;
+  background-color: black;
+  display: none;
+
+}
+
+#resultscheek {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px black solid;
+  background-color: black;
+  display: none;
+
+}
+
+#results p {
+  color: white;
+  font-size: xx-large;
+  font-weight: 100;
+}
+
+#resultslip p {
+  color: white;
+  font-size: xx-large;
+  font-weight: 100;
+}
+
+#resultscheek p {
+  color: white;
+  font-size: xx-large;
+  font-weight: 100;
+
+}
+
+@media (max-width:768px) {
+  .video-description p {
+    font-size: small;
+  }
+
+  #shopall video {
+    width: 100%;
+    overflow-x: hidden;
+    height: fit-content;
+  }
+
+  #videoforeye video {
+
+    height: auto;
+
+  }
+
+  #resultscheek p {
+    font-size: medium;
+
+  }
+}
+
+/* newpage css */
+.flex-list4 {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  overflow-x: hidden;
+}
+
+.flex-list4 a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  /* Text color */
+  text-decoration: none;
+  /* Remove underline from anchor */
+  list-style-type: none;
+  /* Remove bullet points */
+  padding: 5px;
+  /* Padding inside the box */
+  height: 180px;
+  /* Fixed height */
+  width: 163px;
+  /* Fixed width */
+  text-align: center;
+  /* Center text */
+  white-space: nowrap;
+  /* Prevent text wrapping */
+  gap: 20px;
+  flex-shrink: 0;
+  transition: border 0.3s;
+  /* Smooth transition for border */
+}
+
+.flex-list4 a img {
+  max-width: 100%;
+  /* Ensure images fit within the container */
+  height: auto;
+}
+
+.flex-list4 a:focus {
+  border: 1px dotted black;
+  /* Add border when item is clicked or focused */
+}
+
+#explorenew {
+  text-align: center;
+  font-size: xx-large;
+  font-weight: 300;
+  color: white;
+  text-align: center;
+
+}
+
+#exploreneww:hover {
+  background-color: palevioletred;
+
+  transition-duration: 1s;
+
+  p {
+    color: white;
+  }
+
+}
+
+#exploreneww {
+  background-color: black;
+
+}
+
+
+@media (max-width:767px) {
+
+  #explorenew {
+    font-size: 18px;
+  }
+
+  .flex-list4 a {
+    height: 160px;
+    width: 150px;
+
+  }
+
+  .flex-list4 {
+    justify-content: start;
+    gap: 5px;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+  }
+
+  #explorlipoil p {
+    font-size: 25px;
+
+  }
+
+}
+
+.flex-list4 a:hover {
+  color: white;
+  background-color: black;
+  transition: 2s;
+
+}
+
+.flex-list3 a:hover {
+  color: white;
+  background-color: black;
+  transition: 2s;
+
+}
+
+/* lipoil page start */
+.slider-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slider {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 800px;
+  height: 400px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+  height: 100%;
+  align-items: center;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img,
+.slide video {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+}
+
+.navigation {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+}
+
+.navigation button {
+  background-color: transparent;
+  border: none;
+  color: black;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.navigation button:hover {
+  background: black;
+  color: white;
+}
+#explorlipoil p {
+  font-size: 40px;
+  color: palevioletred;
+
+}
+
+#explorlipoil2 p {
+  font-size: 40px;
+color:white;
+}
+#explorlipoil2 {
+  background-color: palevioletred;
+}
+@media (min-width:768px) {
+  #explorlipoil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Adjust this value as needed */
+  }
+  #explorlipoil2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Adjust this value as needed */
+  }
+
+
+}
+
+@media (max-width:767px) {
+
+  .slider {
+    max-width: 500px;
+    height: 400px;
+  }
+  #explorlipoil p {
+    font-size: 35px;
+    text-align: center;
+  }
+  #explorlipoil2 p {
+    font-size: 35px;
+    text-align: center;
+  }
+
+}
+#videoforlipoilnew{
+  display: flex;
+}
+#videoforlipoilnew video {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  /* Ensures the video covers the container while maintaining aspect ratio */
+  overflow-x: hidden;
+
+}
+@media (max-width:767px) {
+  #videoforlipoilnew video {
+    height:auto;
+    object-fit: cover;
+
+  }
+  #explorlipoil2 {
+    background-color: white;
+  }
+  #explorlipoil2 p{
+  color: palevioletred;
+  }
+  
+  
+}
+#lipoilcart{
+  margin-top: 5%;
+display: flex;
+justify-content: center;
+border-bottom: 1px black solid;
+font-size: 45px;
+margin-bottom: 8%;
+font-weight: 200;
+}
+@media (max-width:820px){
+  #lipoilcart{
+    font-size: 35px;
+    text-align: center;
+  }
+}
+
+/* lastchance page css */
+.lastchange_cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  margin-bottom: 4%;
+}
+
+.lastchange_cards .lastchange_card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  height: 400px;
+  width: 300px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 400ms;
+  margin: 10px; /* Adds space around each card */
+  background-size: cover; /* Ensures the image covers the entire card */
+  background-position: center; /* Centers the image within the card */
+}
+
+.lastchange_cards .red {
+    border:2px solid rgb(10, 0, 0);
+  background-image: url('bodypics/hero-mobile.webp'); /* Add your image path here */
+}
+
+.lastchange_cards .blue {
+    border:2px solid #f43f5e;
+
+  background-image: url('bodypics/sliderpicoil2.webp'); /* Add your image path here */
+}
+
+.lastchange_cards .green {
+    border:2px solid red;
+
+  background-image: url('bodypics/lipsticks.webp'); /* Add your image path here */
+}
+
+.lastchange_cards .lastchange_card:hover {
+  transform: scale(1.1, 1.1);
+}
+
+.lastchange_cards:hover > .lastchange_card:not(:hover) {
+  filter: blur(10px);
+  transform: scale(0.9, 0.9);
+}
+
+@media (max-width: 540px) {
+    
+    .lastchange_cards .lastchange_card {
+        height: 150px;
+        width: 90%; /* Adjust width for smaller screens */
+        margin: 10px;
+        background-size: cover;
+    }
+}
+#lastchance{
+      margin-top: 1%;
+      display: flex;
+      justify-content: center;
+      font-size: 45px;
+      margin-bottom: 4%;
+      font-weight: 200;
+      border-bottom: 1px solid black;
+
+      }
+      @media (max-width:820px){
+        #lastchance{
+          font-size: 35px;
+          text-align: center;
+        }
+      }
+
+/* lastchance page css end */

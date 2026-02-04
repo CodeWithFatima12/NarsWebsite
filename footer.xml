@@ -1,0 +1,397 @@
+
+    <!-- footer start -->
+    <div class="container-fluid footerr ">
+
+      <div class="row ">
+        <div class="col-7 ">
+          <table>
+            <tr>
+              <th>About Nars</th>
+              <th>MY Nars</th>
+              <th>Help & Faq</th>
+              <th>Ways to shop</th>
+            </tr>
+            <tr>
+              <td><a href="response1.html">About Nars</a></td>
+              <td><a href="response2.html">My Account</a></td>
+              <td><a href="response1.html">Contact us</a></td>
+              <td><a href="response2.html">What's new</a></td>
+
+            </tr>
+
+            <tr>
+              <td><a href="response2.html">Francois Nars</a>
+              <td><a href="response1.html">Order status</a></td>
+              <td><a href="response2.html">Text Us:1-(302)-246-7185</a></td>
+              <td><a href="response1.html">Last change</a></td>
+              </td>
+
+            </tr>
+            <tr>
+              <td><a href="response1.html">Career</a>
+              <td><a href="response2.html">Gift Cards</a></td>
+              <td><a href="response1.html">Returns</a></td>
+              <td><a href="response1.html">Online Exclusives</a></td>
+              </td>
+
+            </tr>
+            <tr>
+              <td><a href="response2.html">Events</a>
+              <td><a href="response1.html">Off!</a></td>
+              <td><a href="response2.html">Afterpay Faqs</a></td>
+              <td><a href="response2.html">Cult classics</a></td>
+              </td>
+
+            </tr>
+            <tr>
+              <td><a href="response1.html">Nars Pro</a>
+              <td><a href="response2.html">Check Gift Cards</a></td>
+              <td><a href="response1.html">Virtual Artist Consultations</a></td>
+              <td><a href="response2.html">Orgasm Collection</a></td>
+              </td>
+
+            </tr>
+
+          </table>
+        </div>
+        <div class="col-1"></div>
+        <div class="col-4 ">
+          <div class="row formm">
+            <div class="col-12 ">
+              <p id="heading">Be In The NARS</p>
+              <p>Be the first to know about new product <br> launches,
+                exclusive offers and more.</p> <br>
+            </div>
+          </div>
+          <form action="">
+            <div class="row">
+
+              <div class="col-md-12">
+                <div class="form-group">
+                  <label for="email">
+                    <span style="color: brown;">*</span> WHAT IS YOUR EMAIL ADDRESS?</label>
+                  <input type="email" class="form-control inp" id="email" placeholder="YOUR@EMAIL.COM" required>
+                  <br>
+                </div>
+              </div>
+
+
+            </div>
+            <div class="row">
+              <div class=" col-md-6 ">
+                <div class="form-group">
+                  <label for="fname">
+                    <span style="color: brown;">*</span> FIRST NAME</label>
+                  <input type="text" class="form-control inp" id="fname" required>
+
+                </div>
+              </div>
+
+              <div class=" col-md-6">
+                <div class="form-group">
+                  <label for="lastname">
+                    <span style="color: brown;">*</span>LAST NAME</label>
+                  <input type="text" class="form-control inp" id="lastname" required>
+                  <br>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-md-12 ">
+                <div class="form-group">
+                  <label for="phone">MOBILE NUMBER</label>
+                  <input type="text" class="form-control inp" id="phone" placeholder="ENTER MOBILE NUMBER" required
+                  pattern="\(\d{3}\) \d{3}-\d{4}" title="Enter phone number in the format (333) 333-3333"
+                  >
+                </div>
+              </div>
+            </div>
+            <small id="phoneHelp">Example: (333) 333-3333</small> <br>
+            <small>This site is protected by reCAPTCHA and the Google <a href="#">Privacy Policy</a> and <a
+                href="#">Terms
+                of service</a> apply.</small>
+            <br><br>
+            <div class="form-group">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="signup">
+                <label class="form-check-label" for="signup" required>
+                  SIGN UP FOR NARS EMAILS
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="text" required>
+                <label class="form-check-label" for="text">
+                  SIGN UP FOR NARS TEXTS
+                </label>
+              </div>
+            </div>
+            <br>
+            <button type="submit" class="btn ">SUBMIT</button>
+
+          </form>
+          <br>
+          <div class="row">
+            <div class="col-8 d-flex gap-5  footericons">
+              <a href="https://www.instagram.com/narsissist/#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.youtube.com/user/NARSMEDIA"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://web.facebook.com/narscosmetics?_rdc=1&_rdr#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.narscosmetics.com/USA/snapchat-modal.html"><i class="fa-brands fa-snapchat"></i></a>
+              <a href="https://www.youtube.com/user/NARSMEDIA"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <div class="col-4"></div>
+          </div>
+        </div>
+
+      </div>
+      <br>
+      <div class="row footerlast">
+        <div class="col-1"></div>
+        <div class="col-2">
+          <div class="selectcountry">
+            <label for="lnputcountry " id="selectt">SELECT COUNTRY / REGION</label>
+            <br>
+            <select id="inputcountry">
+              <option selected>UNITED STATES</option>
+              <option value="AF">Afghanistan</option>
+              <option value="AL">Albania</option>
+              <option value="DZ">Algeria</option>
+              <option value="AD">Andorra</option>
+              <option value="AO">Angola</option>
+              <option value="AG">Antigua and Barbuda</option>
+              <option value="AR">Argentina</option>
+              <option value="AM">Armenia</option>
+              <option value="AU">Australia</option>
+              <option value="AT">Austria</option>
+              <option value="AZ">Azerbaijan</option>
+              <option value="BS">Bahamas</option>
+              <option value="BH">Bahrain</option>
+              <option value="BD">Bangladesh</option>
+              <option value="BB">Barbados</option>
+              <option value="BY">Belarus</option>
+              <option value="BE">Belgium</option>
+              <option value="BZ">Belize</option>
+              <option value="BJ">pakistan</option>
+            </select>
+
+          </div>
+        </div>
+        <div class="col-1">
+
+        </div>
+        <div class="col-3 ">
+          <p>PRIVACY POLICY <br>
+            DO NOT SELL OR SHARE MY PERSONAL <br>
+            INFORMATION <br>
+            TREMS AND CONDITIONS
+          </p>
+        </div>
+        <div class="col-1">
+
+        </div>
+
+        <div class="col-3">
+          <p>©2024 NARS COSMETICS.ALL RIGHT RESERVED</p>
+        </div>
+        <div class="col-1"></div>
+      </div>
+    </div>
+
+    <!-- footer for small screens start -->
+    <div class="container-fluid smallfooter">
+      <!-- for sections start -->
+      <div class="row">
+        <div class="col-12">
+          <div class="footer-section " id="sectionn1">
+            <span>About NARS</span>
+
+            <span id="sec1" onclick="toggle('section1','sec1','sectionn1')">+</span>
+          </div>
+          <div id="section1" class="links">
+            <a href="response1.html">About Nars</a>
+            <a href="response2.html">Francois Nars</a>
+            <a href="response1.html">Career</a>
+            <a href="response2.html">Events</a>
+            <a href="response1.html">Nars pro</a>
+
+          </div>
+
+          <div class="footer-section " id="sectionn2">
+            <span>MY NARS</span>
+
+            <span id="sec2" onclick="toggle('section2','sec2','sectionn2')">+</span>
+          </div>
+          <div id="section2" class="links">
+            <a href="response2.html">My Account</a>
+            <a href="response1.html">Order Status</a>
+            <a href="response2.html">Gift Cards</a>
+            <a href="response1.html">Off!</a>
+            <a href="response2.html">Check Gift Cards</a>
+          </div>
+          <div class="footer-section " id="sectionn3">
+            <span>HELP & FAQ</span>
+
+            <span id="sec3" onclick="toggle('section3','sec3','sectionn3')">+</span>
+          </div>
+          <div id="section3" class="links">
+            <a href="response1.html">Contact us</a>
+            <a href="response2.html">Text US:1-(302)-246-7185</a>
+            <a href="response1.html">Returns</a>
+            <a href="response2.html">Afterpay Faqs</a>
+            <a href="response1.html">Virtual Artist Consultations</a>
+
+          </div>
+          <div class="footer-section" id="sectionn4">
+            <span>WAYS TO SHOP</span>
+
+            <span id="sec4" onclick="toggle('section4','sec4','sectionn4')">+</span>
+          </div>
+          <div id="section4" class="links">
+            <a href="response2.html">What's new</a>
+            <a href="response1.html">Last Change</a>
+            <a href="response2.html">Cult Classics</a>
+            <a href="response1.html">Online Exclusives</a>
+            <a href="response2.html">Orgasm Collection</a>
+  
+          </div>
+          <br>
+        </div>
+
+      </div>
+
+      <!-- for sections end -->
+
+      <div class="row formm">
+        <div class="col-12 ">
+          <span id="heading">Be In The NARS</span>
+          <p>Be the first to know about new product launches,
+            exclusive offers and more.</p> <br>
+        </div>
+      </div>
+      <form action="">
+        <div class="row">
+
+          <div class="col-md-12">
+            <div class="form-group">
+              <label for="emailaddresss">
+                <span style="color: brown;">*</span> WHAT IS YOUR EMAIL ADDRESS?</label>
+              <input type="email" class="form-control inp" id="emailaddresss" placeholder="YOUR@EMAIL.COM" required>
+              <br>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-12">
+          <div class="form-group">
+            <label for="first-name">
+              <span style="color: brown;">*</span>FIRST NAME</label>
+            <input type="text" class="form-control inp" id="first-name" required>
+            <br>
+          </div>
+        </div>
+
+        <div class="col-md-12">
+          <div class="form-group">
+            <label for="last-name">
+              <span style="color: brown;">*</span>LAST NAME</label>
+            <input type="text" class="form-control inp" id="last-name" required>
+            <br>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-12">
+            <div class="form-group">
+              <label for="phonee">MOBILE NUMBER</label>
+              <input type="text" class="form-control inp" id="phonee" placeholder="ENTER MOBILE NUMBER" required
+              pattern="\(\d{3}\) \d{3}-\d{4}" title="Enter phone number in the format (333) 333-3333"
+              >
+            </div>
+          </div>
+        </div>
+        <small id="phoneHelp">Example: (333) 333-3333</small> <br>
+        <small>This site is protected by reCAPTCHA and the Google <a href="#">Privacy Policy</a> and <a href="#">Terms
+            of service</a> apply.</small>
+        <br><br>
+        <div class="form-group">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="signupp" required>
+            <label class="form-check-label" for="signupp">
+              SIGN UP FOR NARS EMAILS
+            </label>
+          </div>
+        </div>
+        <div class="form-group">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="textt" required>
+            <label class="form-check-label" for="text">
+              SIGN UP FOR NARS TEXTS
+            </label>
+          </div>
+        </div>
+        <br>
+        <button type="submit" class=" btn" id="smallbtn">SUBMIT</button>
+
+      </form>
+
+      <br>
+      <div class="row">
+        <div class="col-12  footericons footericonss">
+          <a href="https://www.instagram.com/narsissist/#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/user/NARSMEDIA"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://web.facebook.com/narscosmetics?_rdc=1&_rdr#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.narscosmetics.com/USA/snapchat-modal.html"><i class="fa-brands fa-snapchat"></i></a>
+          <a href="https://www.youtube.com/user/NARSMEDIA"><i class="fa-brands fa-youtube"></i></a>
+          <br> <br>
+        </div>
+
+
+      </div>
+
+      <!-- lastrow -->
+
+      <div class="row footerlast">
+        <div class=" col-xs-3 col-sm-3">
+          <div class="selectcountry">
+            <label for="lnputcountry " id="selectt">SELECT COUNTRY / REGION</label>
+            <br>
+            <select id="inputcountry">
+              <option selected>UNITED STATES</option>
+              <option value="AF">Afghanistan</option>
+              <option value="AL">Albania</option>
+              <option value="DZ">Algeria</option>
+              <option value="AD">Andorra</option>
+              <option value="AO">Angola</option>
+              <option value="AG">Antigua and Barbuda</option>
+              <option value="AR">Argentina</option>
+              <option value="AM">Armenia</option>
+              <option value="AU">Australia</option>
+              <option value="AT">Austria</option>
+              <option value="AZ">Azerbaijan</option>
+              <option value="BS">Bahamas</option>
+              <option value="BH">Bahrain</option>
+              <option value="BD">Bangladesh</option>
+              <option value="BB">Barbados</option>
+              <option value="BY">Belarus</option>
+              <option value="BE">Belgium</option>
+              <option value="BZ">Belize</option>
+              <option value="BJ">pakistan</option>
+            </select>
+            <br>
+          </div>
+        </div>
+        <div class="col-xs-5 col-sm-5 mt-2">
+          <p>PRIVACY POLICY <br>
+            DO NOT SELL OR SHARE MY PERSONAL
+            INFORMATION <br>
+            TREMS AND CONDITIONS
+          </p>
+        </div>
+        
+        <div class="col-xs-4 col-sm-4">
+          <p>©2024 NARS COSMETICS.ALL RIGHT RESERVED</p>
+        </div>
+      </div>
+      <!-- last row end -->
+    </div>

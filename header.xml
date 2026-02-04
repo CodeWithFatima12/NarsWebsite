@@ -1,0 +1,157 @@
+
+    <!-- first-navbar -->
+    <div class="container-fluid  navbar-large">
+      <div class="row firstrow">
+        <div class="col-4 mt-3">
+          <span id="hammm" onclick="openNav()">&#9776;</span>
+        </div>
+        <div class="col-4 logo">
+          <a href="index.html">
+            <img class="mt-3 " src="bodypics/nars-logo-white.webp" alt="logo">
+          </a>
+        </div>
+        <div class="col-4 ">
+          <div class="row mt-4 ">
+            <div class="col-5 ">
+              <div class="search-bar in2">
+                <input type="text" placeholder="I'M SEARCHING FOR.....">
+                <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+                
+              </div>
+
+
+            </div>
+            <div class="col-sm-7 mt-2 d-flex gap-2 shopping">
+              <a href="Trackorder.html" id="order"><span>TRACK ORDER</span></a>
+              <a href="signup.html"><i class="fa-solid fa-user-large icons"></i></a>
+              <a href="AddToCart.html" ><i class="fa-solid fa-bag-shopping icons "></i>
+                <span class="batch counting">0</span></a>
+            </div>
+  
+          </div>
+        </div>
+
+      </div>
+
+      <div class="row">
+        <div class="col-1"></div>
+        <div class="col-10">
+
+          <ul class="flex-list ">
+            <a class="first" href="newlipoil.html">
+              <li>NEW AFTERGLOW LIP OIL</li>
+            </a>
+            <a class="second" href="Trendingsale.html">
+              <li>TRENDING SALE</li>
+            </a>
+
+            <a class="other" href="new.html">
+              <li>NEW </li>
+            </a>
+            <a class="other" href="makeup.html">
+              <li>MAKEUP</li>
+            </a>
+            <a class="other" href="lastchance.html">
+              <li>LAST CHANCE</li>
+            </a>
+             <a class="second" href="narsassistant.html">
+              <li>NARS ASSISTANT</li>
+            </a>
+
+          </ul>
+        </div>
+        <div class="col-1"></div>
+
+      </div>
+
+    </div>
+
+    <!-- firstend -->
+    <!-- second nav -->
+    <div class="container-fluid  navbar-small">
+      <div class="row d-flex align-items-center justify-content-between firstrow">
+        <!-- First Column: Hamburger -->
+        <div class="col-auto">
+          <span id="hammm" onclick="openNav()">&#9776;</span>
+
+        </div>
+
+        <!-- Second Column: Logo -->
+        <div class="col-auto text-center logo1">
+          <a href="Nars.html">
+            <img class="mt-2 ms-5 " src="bodypics/nars-logo-white.webp" alt="Logo">
+          </a>
+        </div>
+
+        <!-- Third Column: Spans -->
+        <div class="col-auto d-flex gap-2 shopping mt-1">
+          <!-- <span style="color: azure;"><i class="fa-sharp fa-solid fa-magnifying-glass"></i></span> -->
+          <span style="color: azure;"> <a href="signup.html"><i class="fa-solid fa-user-large icons"></i></a></span>
+          <span style="color: azure;"><a href="AddToCart.html"><i class="fa-solid fa-bag-shopping icons"></i>
+              <span class="batch counting">0</span></a>
+          </span>
+
+        </div>
+      </div>
+      <div class="row p-2">
+        <div class="search-bar">
+          <input type="text" placeholder="WHAT ARE YOU LOOKING FOR?">
+          <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+      <div class="row">
+
+        <div class="col-sm-12">
+          <ul class="flex-list ">
+            <a class="first" href="newlipoil.html">
+              <li>NEW AFTERGLOW LIP OIL</li>
+            </a>
+            <a class="second" href="Trendingsale.html">
+              <li>TRENDING SALE</li>
+            </a>
+
+            <a class="other" href="new.html">
+              <li>NEW </li>
+            </a>
+            <a class="other" href="makeup.html">
+              <li>MAKEUP</li>
+            </a>
+            <a class="other" href="lastchance.html">
+              <li>LAST CHANCE</li>
+            </a>
+
+
+          </ul>
+
+
+        </div>
+      </div>
+    </div>
+    <!-- second end -->
+
+    <div id="mySidenav" class="sidenav">
+      <div class="sidenavv">
+        <span id="closee" href="#" class="closebtn" onclick="closeNav()">&times;</span>
+        <a href="newlipoil.html" class=" first">NEW AFTERGLOW LIP OIL</a>
+        <a href="Trendingsale.html" class="second">TRENDING SALE</a>
+        <a href="new.html" class="other">NEW </a>
+        <a href="makeup.html" class="other">MAKEUP</a>
+        <a href="lastchance.html" class="other">LAST CHANCE</a>
+
+      </div>
+      <br><br>
+      <div class="oorder ">
+        <a href="signin.html" class="side ">Sign in </a>
+        <span>/</span>
+        <a href="signup.html" class="side side2 ">Register</a>
+      </div>
+
+      <div class="sidenavvv">
+        <a href="Trackorder.html" class="side other">Track Order</a>
+        <!-- <a href="#" class="side other ">Customer Services</a> -->
+      </div>
+
+    </div>
+
+
+    <!-- header end -->

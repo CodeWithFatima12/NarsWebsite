@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NarsBot Chat</title>
+  <style>
+    body {
+      margin: 0;
+      color: white;
+      background-color: black;
+      display: flex;
+      justify-content:left;
+    align-items: center;
+      height: 100vh;
+      font-size: xx-large;
+    }
+    df-messenger {
+      --df-messenger-button-titlebar-color: white;
+      --df-messenger-chat-background-color: #fff;
+      --df-messenger-font-color: black;
+
+      
+    }
+  </style>
+</head>
+<body>
+<div>
+  <h1 style="margin-left: 5%;">
+    Welcome to  <br>
+    Nars Assistant
+    <br>
+    How I can help ...
+  </h1>
+</div>
+  
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="NarsBot"
+  agent-id="ff5c58aa-518c-497e-9bc7-c67a3919360c"
+  language-code="en"
+></df-messenger>
+
+</body>
+</html>

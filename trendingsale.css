@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
+#product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.cards {
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    height: 480px;
+}
+
+.cards img {
+    height: 250px;
+}
+
+.cards img:hover {
+    height: 50%;
+    transition: 1s;
+
+}
+
+.name {
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.description {
+    font-size: 15px;
+    font-weight: 400;
+
+}
+
+.cards .row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cards button {
+    background-color: transparent;
+    border: 1px solid black;
+    padding: 8px;
+    cursor: pointer;
+    color: black;
+    width: 250px;
+    height: 40px;
+}
+
+.cards button:hover {
+    background-color: black;
+    color: white;
+    transition: 2s;
+}
+
+.tren {
+    position: relative;
+    background-color: black;
+    overflow: hidden;
+    /* Hide overflowing content */
+}
+
+.img-fluid {
+    width: 100%;
+    height: auto;
+}
+
+.textover p {
+    font-size: 50px;
+    color: white;
+    white-space: nowrap;
+    font-weight: 200;
+    /* Prevents the text from wrapping */
+}
+
+.textover p {
+    position: absolute;
+    top: 45%;
+    right: -100%;
+    /* Start position off the left side of the screen */
+    transform: translateY(-50%);
+    padding: 10px;
+    animation: moveText 8s linear infinite;
+    /* Animation to move the text */
+}
+
+@keyframes moveText {
+
+    25%,
+    50% {
+        right: 3%;
+        /* Stay 3% from the right side of the image */
+    }
+}
+
+@media (min-width: 1024px) {
+    .img-fluid {
+        height: 500px;
+    }
+}
+
+@media (max-width: 766px) {
+    .textover p {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 767px) and (max-width: 1023px) {
+    .textover p {
+        font-size: 30px;
+    }
+}

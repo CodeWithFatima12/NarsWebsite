@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nars coasmetics</title>
+    <link rel="stylesheet" href="Nars.css">
+    <link rel="stylesheet" href="makeeup.css">
+    <script src="nars.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- link for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- link for icons end -->
+
+</head>
+
+<body>
+
+
+    <div id="header"></div>
+    <div class="container-fluid">
+
+        <div class="row mt-1">
+            <div class="col-1"></div>
+            <div class="col-sm-5 linkrow">
+                <a href="Nars.html">NARS</a>
+                <span>|</span>
+                <a href="makeup.html">MAKEUP</a>
+            </div>
+            <div class="col-sm-6"></div> <br><br>
+        </div>
+
+        <div class="row mt-1">
+            <div class="col-12">
+                <ul class="flex-list3">
+                    <li>
+                        <a href="#" onclick="showSection('product-list', '/products/category/product')">
+                            <img src="bodypics/shopalllist.webp" alt="Product Image">
+                            SHOP ALL
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showSection('face', '/products/category[@name=\'Face\']/product')">
+                            <img src="bodypics/facelist.webp" alt="Product Image">
+                            FACE
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showSection('eye', '/products/category[@name=\'Eye\']/product')">
+                            <img src="bodypics/eyelist.webp" alt="Product Image">
+                            EYE
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showSection('lip', '/products/category[@name=\'Lip\']/product')">
+                            <img src="bodypics/liplist.webp" alt="Product Image">
+                            LIP
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showSection('cheek', '/products/category[@name=\'Cheek\']/product')">
+                            <img src="bodypics/cheeklist.webp" alt="Product Image">
+                            CHEEK
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showSection('skincare-body', '/products/category[@name=\'SkinCare\']/product')">
+                            <img src="bodypics/skincare&body.webp" alt="Product Image">
+                            SKINCARE & BODY
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showSection('sets-gifts', '/products/category[@name=\'SetsGifts\']/product')">
+                            <img src="bodypics/setsandgiftslist.webp" alt="Product Image">
+                            SETS & GIFTS
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <br><br><br>
+        
+        <div id="product-list" class="section active">
+            <!-- Shop All Products will be dynamically inserted here -->
+        </div>
+    
+            <div id="face" class="section">
+                <!-- Face Products -->
+            </div>
+            <br><br>
+            <div class="video-description" >
+                <p>Blush</p>
+                <p>Foundation</p>
+            </div>
+    
+            <div id="videosetting" >
+                <video autoplay muted loop>
+                    <source src="videosforcards/Blush_Application_Orgasm.mp4" type="video/mp4">
+                </video>
+                <!-- <video controls>
+                    <source src="videosforcards/foundationvideo.mp4" type="video/mp4">
+                </video> -->
+                
+                <video autoplay muted loop>
+                    <source src="videosforcards/foundationvideo.mp4" type="video/mp4">
+                </video>
+            </div>
+    
+    
+        <div id="eye" class="section">
+            <!-- Eye Products -->
+    
+        </div>
+          
+          <div id="results" style="margin-top: 40px;">
+            <p>SEE THE RESULTS</p>
+            
+          </div>
+          
+        <div id="videoforeye">
+    
+            <video autoplay muted loop>
+                <source src="videosforcards/Palette.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted loop>
+                <source src="videosforcards/Eyeliner.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted loop>
+                <source src="videosforcards/EyeshadowStickDark.mp4" type="video/mp4">
+            </video>
+    
+        </div>
+    
+        <div id="lip" class="section">
+            <!-- Lip Products -->
+        </div>
+    
+        <div id="resultslip" style="margin-top: 40px;">
+            <p>SEE THE RESULTS ON LIPS</p>
+            
+          </div>
+    
+        <div id="videoforlip">
+    
+            <video autoplay muted loop>
+                <source src="videosforcards/lipsglows.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted loop>
+                <source src="videosforcards/luxurylipstickvideo.mp4" type="video/mp4">
+            </video>
+    
+    
+        </div>
+    
+        <div id="cheek" class="section">
+            <!-- Cheek Products -->
+        </div>
+        <div id="resultscheek" style="margin-top: 40px;">
+            <p>APPLY PRODUCTS ON CHEEKS</p>
+            
+          </div>
+    
+        <div id="videoforcheek">
+    
+            <video autoplay muted loop>
+                <source src="videosforcards/Blush_Application_Orgasm.mp4" type="video/mp4">
+            </video>
+    
+            <video autoplay muted loop>
+                <source src="videosforcards/liquidblush.mp4" type="video/mp4">
+            </video>
+    
+        </div>
+    
+        <div id="skincare-body" class="section" style="margin-bottom: 15px;">
+            <!-- Skincare & Body Products -->
+             
+        </div>
+        <div id="sets-gifts" class="section" style="margin-bottom: 15px;">
+            <!-- Sets & Gifts Products -->
+        </div>
+    
+        <script>
+            function showSection(sectionId, xpath) {
+                // Hide all sections
+                const sections = document.querySelectorAll('.section');
+                for (let i = 0; i < sections.length; i++) {
+                    sections[i].style.display = 'none';
+                }
+        
+                // Show the selected section
+                const sectionToShow = document.getElementById(sectionId);
+                sectionToShow.style.display = 'flex';
+
+                 // Hide video 
+            const videoSection = document.getElementById('videosetting');
+            const videoDescription = document.querySelector('.video-description');
+            if (sectionId === 'face') {
+                videoSection.style.display = 'flex';
+                videoDescription.style.display = 'flex';
+            }
+
+            else {
+                videoSection.style.display = 'none';
+                videoDescription.style.display = 'none';
+            }
+
+
+            // Hide and show specific video section for 'eye' 
+            const videoSection2 = document.getElementById('videoforeye');
+            const videoDescription2 = document.getElementById('results');
+
+            if (sectionId === 'eye') { videoSection2.style.display = 'flex';
+            videoDescription2.style.display = 'flex';
+             } 
+            else { videoSection2.style.display = 'none'; 
+            videoDescription2.style.display = 'none';
+
+            }
+            const videoSection3 = document.getElementById('videoforlip');
+            const videoDescription3 = document.getElementById('resultslip');
+
+            if (sectionId === 'lip') { videoSection3.style.display = 'flex';
+            videoDescription3.style.display = 'flex';
+             } 
+            else { videoSection3.style.display = 'none'; 
+            videoDescription3.style.display = 'none';
+
+            }
+
+
+                        // Hide and show specific video section for 'eye' 
+            const videoSection4 = document.getElementById('videoforcheek');
+            const videoDescription4 = document.getElementById('resultscheek');
+
+            if (sectionId === 'cheek') { videoSection4.style.display = 'flex';
+            videoDescription4.style.display = 'flex';
+             } 
+            else { videoSection4.style.display = 'none'; 
+            videoDescription4.style.display = 'none';
+
+            }
+
+        
+                // Load XML file
+                const xhr = new XMLHttpRequest();
+                xhr.open('GET', 'NarsProducts.xml', true);
+                xhr.onload = function () {
+                    if (xhr.status === 200) {
+                        const xml = xhr.responseXML;
+                        const products = xml.evaluate(xpath, xml, null, XPathResult.ANY_TYPE, null);
+        
+                        // Clear the previous content
+                        sectionToShow.innerHTML = '';
+        
+                        let product = products.iterateNext();
+                        while (product) {
+                            const productName = product.querySelector('name').textContent;
+                            const productPrice = product.querySelector('price').textContent;
+                            const productDescription = product.querySelector('description').textContent;
+                            const productImage = product.querySelector('image').textContent;
+        
+                            const productHTML = `
+                                <div class="cards">
+                                    <p class="description">${productDescription}</p>
+                                    <img src="${productImage}" alt="${productName}">
+                                    <p class="name">${productName}</p> 
+                                    <div class="row">
+                                        <div class="col-8"></div>
+                                        <div class="col-4">
+                                            <span>$${productPrice}</span>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <br>
+                                           <button onclick="addToBag('${productImage}', '${productName}', '${productPrice}')">ADD TO BAG</button>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+        
+                            sectionToShow.insertAdjacentHTML('beforeend', productHTML);
+                            product = products.iterateNext();
+                        }
+                    }
+                };
+                xhr.send();
+                
+            }
+             
+            // Show the default section
+            showSection('product-list', '/products/category/product');
+
+        </script>
+        
+        <div id="footer"></div>
+        
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

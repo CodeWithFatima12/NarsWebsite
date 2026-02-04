@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <category name="Lip">
+        <product>
+        
+        <name>LIP OIL</name>
+        <price>19.99</price>
+        
+        <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+        <image>bodypics/lipoilcards.webp</image>
+    </product>
+    <product>
+        <name>LIPSTICK</name>
+        <price>9.99</price>
+        <description><![CDATA[ <span style="color: red;">Limited</span><br> Buy Now  ]]></description>
+        <image>bodypics/lipstickcard.webp</image>
+    </product>
+    <product>
+        <name>Brown lipstick</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lipstickbrowncard.webp</image>
+    </product>
+    <product>
+        <name>LIPSTICKS SET</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">Limited</span><br> Buy Now  ]]></description>
+
+        <image>bodypics/lipsticks.webp</image>
+    </product>
+    <product>
+        <name>SET</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/setslip.webp</image>
+    </product>
+        <product>
+        <name>MATTE LIPSTICK</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/newyearlipstick.webp</image>
+    </product>
+
+        <product>
+        <name>LUXURY LIPSTICK</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/LuxuryLipstick.jpg</image>
+    </product>
+        <product>
+        <name>MINI LIPSHINE</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/AfterglowLipShine.webp</image>
+    </product>
+
+    </category>
+    <category name="Face">
+     <product>
+        
+        <name>BODY GLOW</name>
+        <price>19.99</price>
+                <image>bodypics/bodyglowcards.jpg</image>
+
+        <description><![CDATA[ <span style="color: red;">New</span><br> Limited Edition  ]]></description>
+    </product>
+        <product>
+        <name>SETTING POWDER</name>
+        <price>28.00</price>
+        <description><![CDATA[ <span style="color: red;">Last Chance</span><br> Buy Now  ]]></description>
+
+        <image>bodypics/blushcards.jpg</image>
+    </product>
+<product>
+        <name>EYESHADOW</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/GOLDRushEyeshadowcards.webp</image>
+    </product>
+
+    <product>
+        <name>FOUNDATION</name>
+        <price>25.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/facelist.webp</image>
+    </product>
+        <product>
+        <name>FACE PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/FacePalette.jpg</image>
+    </product>
+<product>
+        <name>MATTE CONCEALER</name>
+        <price>32.00</price>
+        <description><![CDATA[ <span style="color: red;">Year Sale</span><br>Buy Now  ]]></description>
+
+        <image>bodypics/concealer.webp</image>
+    </product>
+    <product>
+        <name>FOUNDATION</name>
+        <price>54.00</price>
+          <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/foundationcards.webp</image>
+    </product>
+    <product>
+        <name>RADIANCE SET</name>
+        <price>77.40</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br>Buy Now  ]]></description>
+
+        <image>bodypics/radiancesetcard.jpg</image>
+    </product>
+        <product>
+        <name>POWDER BRUSH</name>
+        <price>40.00</price>
+         <description><![CDATA[ <span style="color: red;">Last Chance</span><br>Buy Now  ]]></description>
+
+        <image>bodypics/powderblushcards.webp</image>
+    </product>
+
+<product>
+        <name>FOUNDATION SET</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> By Now  ]]></description>
+
+        <image>bodypics/facefoundation.jpg</image>
+    </product>
+            <product>
+        <name>SERUM</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/serumcards.webp</image>
+    </product>
+
+    <product>
+        <name>MATTE SET</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/allmatteset.jpg</image>
+    </product>
+
+    </category>
+    <category name="Eye">
+    <product>
+        <name>EYESHADOW</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">Last Set</span><br> Buy Now  ]]></description>
+
+        <image>bodypics/GOLDRushEyeshadowcards.webp</image>
+    </product>
+            <product>
+        <name>LASH GEL</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lashgelcards.webp</image>
+
+    </product>
+
+    <product>
+        <name>BROW PERFECTOR</name>
+        <price>25.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/browperfectorcards.jpg</image>
+    </product>
+            <product>
+        <name>POWDER BRUSH</name>
+        <price>40.00</price>
+         <description><![CDATA[ <span style="color: red;">Last Chance</span><br> Buy Now  ]]></description>
+
+        <image>bodypics/powderblushcards.webp</image>
+    </product>
+
+   <product>
+        <name>EYE CURLER</name>
+        <price>20.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/eyecurler.jpg</image>
+    </product>
+        <product>
+        <name> PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/FacePalette.jpg</image>
+    </product>
+        <product>
+        <name>EYELINER PENCIL</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">Limited</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/eyelinerpencile.webp</image>
+    </product>
+        <product>
+        <name>EYESHADOW PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/EyeshadowPalette.webp</image>
+    </product>
+
+    </category>
+    <category name="Cheek">
+        <product>
+        <name>POWDERBLUSH</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/powderblush.webp</image>
+    </product>
+            <product>
+        <name>POWDER BRUSH</name>
+        <price>40.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/powderblushcards.webp</image>
+    </product>
+
+            <product>
+        <name>FACE PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/FacePalette.jpg</image>
+    </product>
+
+        <product>
+        <name>BRONZING POWDER</name>
+            <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <price>29.99</price>
+        <image>bodypics/bronzingpowder.webp</image>
+    </product>
+<product>
+                <name>SET</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/setslip.webp</image>
+
+    </product>
+    <product>
+                <name>TONING LOTION</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lotioncards.jpg</image>
+
+    </product>
+    <product>
+                <name>MATTE CONCEALER</name>
+        <price>32.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/concealer.webp</image>
+    </product>
+<product>
+        <name>EYESHADOW</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/GOLDRushEyeshadowcards.webp</image>
+    </product>
+
+    </category>
+        <category name="SkinCare">
+                <product>
+        <name>POWDER BRUSH</name>
+        <price>40.00</price>
+         <description><![CDATA[ <span style="color: red;">Limited</span><br> Buy Now  ]]></description>
+
+        <image>bodypics/powderblushcards.webp</image>
+    </product>
+
+<product>
+        <name>TONING LOTION</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lotioncards.jpg</image>
+    </product>
+    <product>
+        <name>NIGHT TREATMENT</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/nighttreatmentcards.webp</image>
+    </product>
+        <product>
+        <name>SERUM</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/serumcards.webp</image>
+    </product>
+       <product>
+        <name>LASH GEL</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lashgelcards.webp</image>
+
+    </product>
+<product>
+        <name>TONING LOTION</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">Limited</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lotioncards.jpg</image>
+    </product>
+        <product>
+        <name>RADIANCE SET</name>
+        <price>77.40</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/radiancesetcard.jpg</image>
+    </product>
+        <product>
+        <name>MINI LIPSHINE</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/AfterglowLipShine.webp</image>
+    </product>
+    <product>
+        <name>FOUNDATION</name>
+        <price>54.00</price>
+          <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/foundationcards.webp</image>
+    </product>
+    <product>
+        <name>POWDERBLUSH</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/powderblush.webp</image>
+    </product>
+
+    </category>
+        <category name="SetsGifts">
+        <product>
+        <name>EYESHADOW</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/GOLDRushEyeshadowcards.webp</image>
+    </product>
+        <product>
+        <name>LASH GEL</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">Limited</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/lashgelcards.webp</image>
+
+    </product>
+
+    <product>
+        <name>BROW PERFECTOR</name>
+        <price>25.00</price>
+        <description><![CDATA[ <span style="color: red;">Limited</span><br> Buy Now  ]]></description>
+
+        <image>bodypics/browperfectorcards.jpg</image>
+    </product>
+    <product>
+        <name>BODY GLOW</name>
+        <price>41.30</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/bodyglowcards.jpg</image>
+    </product>
+
+         <product>
+        <name>EYE CURLER</name>
+        <price>20.00</price>
+        <description><![CDATA[ <span style="color: red;">Limited</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/eyecurler.jpg</image>
+    </product>
+        <product>
+        <name> PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/FacePalette.jpg</image>
+    </product>
+        <product>
+        <name>EYELINER PENCIL</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/eyelinerpencile.webp</image>
+    </product>
+        <product>
+        <name>EYESHADOW PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/EyeshadowPalette.webp</image>
+    </product>
+<product>
+        <name>MATTE CONCEALER</name>
+        <price>32.00</price>
+        <description><![CDATA[ <span style="color: red;">Limited</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/concealer.webp</image>
+    </product>
+    <product>
+        <name>FOUNDATION</name>
+        <price>54.00</price>
+          <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/foundationcards.webp</image>
+    </product>
+    <product>
+        <name>RADIANCE SET</name>
+        <price>77.40</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/radiancesetcard.jpg</image>
+    </product>
+
+    </category>
+
+
+    <category name="Lipoil">
+        <product>
+        <id>1</id>
+        
+        <name>LIP OIL</name>
+        <price>19.99</price>
+        
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+        <image>bodypics/lipoilcards.webp</image>
+    </product>
+    <product>
+        <id>4</id>
+        <name>SET</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/setslip.webp</image>
+    </product>
+        <product>
+        <id>5</id>
+        <name>MATTE LIPSTICK</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/newyearlipstick.webp</image>
+    </product>
+
+        <product>
+        <id>7</id>
+        <name>MINI LIPSHINE</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Year Sale  ]]></description>
+
+        <image>bodypics/AfterglowLipShine.webp</image>
+    </product>
+
+    </category>
+
+
+
+    <category name="Trending">
+    <product>
+        <id>1</id>
+        
+        <name>LIP OIL</name>
+        <price>19.99</price>
+        
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+        <image>bodypics/lipoilcards.webp</image>
+    </product>
+    <product>
+        <id>2</id>
+        <name>LIPSTICK</name>
+        <price>9.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+        <image>bodypics/lipstickcard.webp</image>
+    </product>
+    <product>
+        <id>3</id>
+        <name>Brown lipstick</name>
+        <price>29.99</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lipstickbrowncard.webp</image>
+    </product>
+        <product>
+        <id>4</id>
+        <name>SETTING POWDER</name>
+        <price>28.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/blushcards.jpg</image>
+    </product>
+<product>
+        <id>5</id>
+        <name>EYESHADOW</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/GOLDRushEyeshadowcards.webp</image>
+    </product>
+            <product>
+        <id>6</id>
+        <name>LASH GEL</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lashgelcards.webp</image>
+
+    </product>
+
+    <product>
+        <id>7</id>
+        <name>BROW PERFECTOR</name>
+        <price>25.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/browperfectorcards.jpg</image>
+    </product>
+    <product>
+        <id>8</id>
+        <name>BODY GLOW</name>
+        <price>41.30</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/bodyglowcards.jpg</image>
+    </product>
+        <product>
+        <id>9</id>
+        <name>FACE PALETTE</name>
+        <price>59.00</price>
+                <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/FacePalette.jpg</image>
+    </product>
+<product>
+        <id>10</id>
+        <name>MATTE CONCEALER</name>
+        <price>32.00</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/concealer.webp</image>
+    </product>
+    <product>
+        <id>11</id>
+        <name>FOUNDATION</name>
+        <price>54.00</price>
+          <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/foundationcards.webp</image>
+    </product>
+    <product>
+        <id>12</id>
+        <name>RADIANCE SET</name>
+        <price>77.40</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/radiancesetcard.jpg</image>
+    </product>
+        <product>
+        <id>13</id>
+        <name>POWDER BRUSH</name>
+        <price>40.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/powderblushcards.webp</image>
+    </product>
+
+<product>
+        <id>14</id>
+        <name>TONING LOTION</name>
+        <price>19.99</price>
+        <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/lotioncards.jpg</image>
+    </product>
+    <product>
+        <id>15</id>
+        <name>NIGHT TREATMENT</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/nighttreatmentcards.webp</image>
+    </product>
+        <product>
+        <id>16</id>
+        <name>SERUM</name>
+        <price>85.00</price>
+         <description><![CDATA[ <span style="color: red;">New</span><br> Trending Sale  ]]></description>
+
+        <image>bodypics/serumcards.webp</image>
+    </product>
+
+    </category>
+
+</products>
